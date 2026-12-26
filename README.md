@@ -193,7 +193,6 @@ This system is based on the `openarmx_arm_driver` package, mainly using the foll
 
 - **Wei Lindong** (魏林栋)
 - Company: Chengdu Changshu Robot Co., Ltd. (成都长数机器人有限公司)
-- Website: https://openarmx.com/
 
 ## Version
 
