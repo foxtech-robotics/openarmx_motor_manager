@@ -193,7 +193,6 @@ scripts:                      # MoveIt 脚本路径
 
 - **魏林栋** (Wei Lindong)
 - 公司：成都长数机器人有限公司
-- 网站：https://openarmx.com/
 
 ## 版本
 
